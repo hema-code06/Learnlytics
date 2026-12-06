@@ -73,6 +73,8 @@ const EntryModal = ({ close, refresh, edit }) => {
 
         <input
           type="number"
+          step="0.25"
+          min="0.25"
           placeholder="Study Hours"
           value={hours}
           onChange={(e) => setHours(e.target.value)}
